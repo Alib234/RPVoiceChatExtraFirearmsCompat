@@ -1,0 +1,15 @@
+{
+	"type":"content",
+	"name":"RP Voice Chat&Extra Firearms Compat",
+	"version":"1.0.0",
+	"modID":"rpvoicechatextrafirearmscompat",
+	"authors":["Alib234"],
+	"side":"Universal",
+	"requiredOnClient":true,
+	"requiredOnServer":true,
+	"dependencies":
+	{
+		"rpvoicechat":"",
+		"mannyextrafirearms":""
+	}
+}
